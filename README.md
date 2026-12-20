@@ -1,1 +1,1 @@
-[LeetCode Profile](https://leetcode.com/u/MADHANnvp2006/)
+![LeetCode Heatmap](https://leetcard.jacoblin.cool/MADHANnvp2006?ext=heatmap&theme=dark)
