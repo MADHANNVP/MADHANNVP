@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:302b63,100:00d4ff&height=200&section=header&text=MADHAN%20M&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Turning%20Ideas%20Into%20Real%20Applications&descAlignY=60&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:302b63,100:00d4ff&height=180&section=header&text=MADHAN%20M&fontSize=60&fontColor=ffffff&fontAlignY=55&animation=fadeIn" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Hey+there!+I'm+Madhan+%F0%9F%91%8B;Java+Full+Stack+Developer;Spring+Boot+%7C+React.js+%7C+MySQL;Building+Today%2C+Improving+Tomorrow+%F0%9F%9A%80" />
 
