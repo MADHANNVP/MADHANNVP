@@ -91,7 +91,7 @@ A digital banking management application with account management and transaction
 <div align="center">
 
 <a href="https://leetcode.com/u/MADHANnvp2006/">
-<img src="https://leetcard.jacoblin.cool/MADHANnvp2006?theme=dark&font=Fira+Code&ext=heatmap" width="90%" />
+<img src="https://leetcard.jacoblin.cool/MADHANnvp2006?theme=dark&font=Fira+Code" width="90%" />
 </a>
 
 </div>
