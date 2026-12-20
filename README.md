@@ -16,9 +16,9 @@
 
 ---
 
-## 👨‍💻 A Little About Me
+## 👨‍💻 About Me
 
-Hello! I'm **Madhan**, a developer who enjoys learning, creating, experimenting and growing through code.
+Hello! I'M **Madhan**, a developer who enjoys learning, creating, experimenting and growing through code.
 
 - 🎓 B.Tech – Information Technology
 - 💡 Interested in Java Full Stack Development.
