@@ -1,1 +1,1 @@
-![LeetCode Stats](https://leetcard.jacoblin.cool/MADHANnvp2006?theme=dark&font=Baloo&ext=heatmap)
+[![LeetCode](https://leetcode.com/favicon.ico)](https://leetcode.com/u/MADHANnvp2006/)
