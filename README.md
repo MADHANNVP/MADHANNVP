@@ -1,1 +1,1 @@
-[![LeetCode](https://img.shields.io/badge/LeetCode-Madhan-orange?logo=leetcode&logoColor=white)](https://leetcode.com/u/MADHANnvp2006/)
+![LeetCode Stats](https://leetcard.jacoblin.cool/MADHANnvp2006?theme=dark&font=Baloo&ext=heatmap)
